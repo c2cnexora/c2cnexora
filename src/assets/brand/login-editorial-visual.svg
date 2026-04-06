@@ -1,0 +1,59 @@
+<svg width="1440" height="960" viewBox="0 0 1440 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101010"/>
+      <stop offset="1" stop-color="#1F1F1F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="810" y1="170" x2="1320" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6D6BE"/>
+      <stop offset="1" stop-color="#B79359"/>
+    </linearGradient>
+    <linearGradient id="leftPaper" x1="130" y1="130" x2="620" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF4E9"/>
+      <stop offset="1" stop-color="#EADCC4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="960" fill="url(#bg)"/>
+  <circle cx="1295" cy="95" r="145" fill="#D8C3A0" fill-opacity="0.12"/>
+  <circle cx="150" cy="835" r="170" fill="#D8C3A0" fill-opacity="0.1"/>
+
+  <rect x="72" y="72" width="1296" height="816" rx="32" fill="#141414" stroke="#3D372E" stroke-width="2"/>
+
+  <rect x="132" y="132" width="500" height="696" rx="24" fill="url(#leftPaper)"/>
+  <text x="186" y="207" fill="#171717" font-size="34" font-family="Georgia, Cambria, serif" font-weight="700">C2C NEXORA</text>
+  <text x="186" y="238" fill="#5C5448" font-size="14" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700" letter-spacing="3">LOGIN INTELLIGENCE DESK</text>
+
+  <rect x="186" y="286" width="392" height="98" rx="16" fill="#191919"/>
+  <text x="214" y="344" fill="#E6D6BE" font-size="34" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="800">92%</text>
+  <text x="316" y="344" fill="#F4ECDD" font-size="17" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="600">Career Readiness Confidence</text>
+
+  <rect x="186" y="410" width="392" height="368" rx="18" fill="#111111"/>
+  <text x="216" y="454" fill="#D8C3A0" font-size="14" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700" letter-spacing="2">REAL-TIME COHORT SIGNALS</text>
+  <path d="M220 730L286 662L364 698L448 612L548 674" stroke="#D8C3A0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="220" cy="730" r="8" fill="#D8C3A0"/>
+  <circle cx="286" cy="662" r="8" fill="#D8C3A0"/>
+  <circle cx="364" cy="698" r="8" fill="#D8C3A0"/>
+  <circle cx="448" cy="612" r="8" fill="#D8C3A0"/>
+  <circle cx="548" cy="674" r="8" fill="#D8C3A0"/>
+
+  <rect x="700" y="142" width="620" height="124" rx="20" fill="url(#gold)"/>
+  <text x="752" y="214" fill="#171717" font-size="34" font-family="Georgia, Cambria, serif" font-weight="700">Campus to Corporate Signal Room</text>
+
+  <rect x="700" y="296" width="620" height="532" rx="24" fill="#F9F3E8"/>
+  <text x="752" y="360" fill="#1A1A1A" font-size="24" font-family="Georgia, Cambria, serif" font-weight="700">Executive Snapshot</text>
+
+  <rect x="752" y="392" width="516" height="92" rx="13" fill="#E9DDC7"/>
+  <text x="784" y="428" fill="#181818" font-size="17" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">Mentor Panel</text>
+  <text x="784" y="458" fill="#4D463B" font-size="14" font-family="ui-sans-serif, system-ui, sans-serif">Communication and product ownership are tracking above benchmark.</text>
+
+  <rect x="752" y="506" width="516" height="92" rx="13" fill="#EFE5D5"/>
+  <text x="784" y="542" fill="#181818" font-size="17" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">Hiring Lens</text>
+  <text x="784" y="572" fill="#4D463B" font-size="14" font-family="ui-sans-serif, system-ui, sans-serif">Portfolio narratives now map strongly to real role requirements.</text>
+
+  <rect x="752" y="620" width="516" height="170" rx="13" fill="#161616"/>
+  <text x="784" y="664" fill="#D8C3A0" font-size="17" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">C2C NEXORA TELEMETRY</text>
+  <rect x="784" y="688" width="450" height="17" rx="8.5" fill="#D8C3A0"/>
+  <rect x="784" y="718" width="360" height="17" rx="8.5" fill="#C9AE82"/>
+  <rect x="784" y="748" width="418" height="17" rx="8.5" fill="#B79359"/>
+</svg>
